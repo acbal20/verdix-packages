@@ -19,6 +19,27 @@ Size: 134916
 MD5sum: c060882af64d182cd3405ccf3b7c8d85
 SHA256: ae498401c986f152a4acaf1c0c5c3031044aa43296c8baced9fb15b3cf61086c
 
+Package: jarvix
+Version: 0.1.1+termux1
+Architecture: all
+Maintainer: VERDIX Packaging <verdix@example.com>
+Installed-Size: 596
+Depends: python
+Suggests: vdx
+Section: misc
+Priority: optional
+Description: JARVIX: coordinador y constructor de VERDIX
+ JARVIX es la IA de coordinación, verificación y construcción de
+ VERDIX, con NOX como autoridad humana. Este paquete instala el
+ motor (see), la TUI (jarvix), el servidor de chat (jarvix-chat),
+ la CLI de misión (jarvix-mision) y el panel (jarvix-panel).
+ Los modelos de lenguaje y Ollama NO se incluyen: se declaran
+ como sugerencia y se configuran aparte.
+Filename: pool/main/j/jarvix/jarvix_0.1.1+termux1_all.deb
+Size: 135176
+MD5sum: 1d1a8e27dcbcc8c069c94762ce435dcd
+SHA256: f72c7eeb76a97962ebd6d79702b3061c31920d2c86528dbfe08d7a444916b6fb
+
 Package: vdx
 Version: 0.1.1+termux1
 Architecture: all
