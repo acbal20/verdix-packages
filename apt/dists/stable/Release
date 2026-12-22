@@ -1,0 +1,20 @@
+Origin: VERDIX
+Label: VERDIX
+Suite: stable
+Codename: stable
+Date: Thu, 01 Jan 2026 00:00:00 +0000
+Architectures: all amd64 arm64 armhf i386
+Components: main
+Description: Repositorio oficial de VERDIX (JARVIX y VDX)
+MD5Sum:
+ 985e15fa11e3bee0a7583b50d6c4a5d8             1466 main/binary-all/Packages
+ 985e15fa11e3bee0a7583b50d6c4a5d8             1466 main/binary-amd64/Packages
+ 985e15fa11e3bee0a7583b50d6c4a5d8             1466 main/binary-arm64/Packages
+ 985e15fa11e3bee0a7583b50d6c4a5d8             1466 main/binary-armhf/Packages
+ 985e15fa11e3bee0a7583b50d6c4a5d8             1466 main/binary-i386/Packages
+SHA256:
+ 9880bc1e94ebdbf48c939b8d68ec61007c060b0aab55dda4e98fd434ef309498             1466 main/binary-all/Packages
+ 9880bc1e94ebdbf48c939b8d68ec61007c060b0aab55dda4e98fd434ef309498             1466 main/binary-amd64/Packages
+ 9880bc1e94ebdbf48c939b8d68ec61007c060b0aab55dda4e98fd434ef309498             1466 main/binary-arm64/Packages
+ 9880bc1e94ebdbf48c939b8d68ec61007c060b0aab55dda4e98fd434ef309498             1466 main/binary-armhf/Packages
+ 9880bc1e94ebdbf48c939b8d68ec61007c060b0aab55dda4e98fd434ef309498             1466 main/binary-i386/Packages

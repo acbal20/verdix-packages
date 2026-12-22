@@ -1,0 +1,40 @@
+Package: jarvix
+Version: 0.1.0
+Architecture: all
+Maintainer: VERDIX Packaging <verdix@example.com>
+Installed-Size: 594
+Depends: python3 (>= 3.10)
+Recommends: bubblewrap
+Suggests: ollama, vdx
+Section: misc
+Priority: optional
+Description: JARVIX: coordinador y constructor de VERDIX
+ JARVIX es la IA de coordinación, verificación y construcción de
+ VERDIX, con NOX como autoridad humana. Este paquete instala el
+ motor (see), la TUI (jarvix), el servidor de chat (jarvix-chat),
+ la CLI de misión (jarvix-mision) y el panel (jarvix-panel).
+ Los modelos de lenguaje y Ollama NO se incluyen: se declaran
+ como sugerencia y se configuran aparte.
+Filename: pool/main/j/jarvix/jarvix_0.1.0_all.deb
+Size: 134876
+MD5sum: 981ee5b6cfcee9e2681bd6ed1a101822
+SHA256: 6d823c5351865219e59190d192e12d70847bb1077d707f71084d35c7ce869128
+
+Package: vdx
+Version: 0.1.1
+Architecture: all
+Maintainer: VERDIX Packaging <verdix@example.com>
+Installed-Size: 249
+Depends: python3 (>= 3.10)
+Section: devel
+Priority: optional
+Description: Intérprete del lenguaje VDX (VERDIX LANG)
+ VDX es el lenguaje de scripting de VERDIX OS.
+ Este paquete instala el intérprete de referencia escrito en Python,
+ el comando vdx, los ejemplos, la biblioteca estándar y las fuentes
+ del runtime nativo en Zig (sin binarios compilados).
+Filename: pool/main/v/vdx/vdx_0.1.1_all.deb
+Size: 50368
+MD5sum: c8d19b616713a2fd00b8e9171dec4cdd
+SHA256: 0c0ab011862d55dab2f3725c152c7264c75cb467cf7a660758bec5307150d54d
+

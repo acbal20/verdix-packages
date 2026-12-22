@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<title>VERDIX · repositorio de paquetes</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 46rem; margin: 2rem auto;
+         padding: 0 1rem; line-height: 1.5; color: #222; }
+  code, pre { background: #f4f4f4; padding: .15rem .35rem; border-radius: 4px; }
+  pre { padding: .8rem; overflow-x: auto; }
+  h1 { color: #1a5; }
+</style>
+<h1>VERDIX · repositorio de paquetes</h1>
+<p>Paquetes jarvix, vdx para Ubuntu/Debian y Termux.</p>
+<h2>Ubuntu / Debian</h2>
+<pre>curl -fsSL https://TU-USUARIO.github.io/TU-REPO/apt/verdix.gpg \
+  | sudo tee /usr/share/keyrings/verdix.gpg &gt; /dev/null
+echo "deb [signed-by=/usr/share/keyrings/verdix.gpg] https://TU-USUARIO.github.io/TU-REPO/apt stable main" \
+  | sudo tee /etc/apt/sources.list.d/verdix.list
+sudo apt update
+sudo apt install jarvix vdx</pre>
+<h2>Termux</h2>
+<pre>curl -fsSL https://TU-USUARIO.github.io/TU-REPO/termux/verdix.gpg \
+  | tee $PREFIX/etc/apt/trusted.gpg.d/verdix.gpg &gt; /dev/null
+echo "deb [signed-by=$PREFIX/etc/apt/trusted.gpg.d/verdix.gpg] https://TU-USUARIO.github.io/TU-REPO/termux stable main" \
+  &gt; $PREFIX/etc/apt/sources.list.d/verdix.list
+pkg update
+pkg install jarvix vdx</pre>
+<p>Instrucciones completas en INSTALACION.md del proyecto.</p>
+</html>
