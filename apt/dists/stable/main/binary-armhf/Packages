@@ -24,7 +24,7 @@ Package: jarvix
 Version: 0.1.1
 Architecture: all
 Maintainer: VERDIX Packaging <verdix@example.com>
-Installed-Size: 595
+Installed-Size: 596
 Depends: python3 (>= 3.10)
 Recommends: bubblewrap
 Suggests: ollama, vdx
@@ -38,9 +38,9 @@ Description: JARVIX: coordinador y constructor de VERDIX
  Los modelos de lenguaje y Ollama NO se incluyen: se declaran
  como sugerencia y se configuran aparte.
 Filename: pool/main/j/jarvix/jarvix_0.1.1_all.deb
-Size: 135220
-MD5sum: c6868f069e967eb955ae58d83e7c069b
-SHA256: 3e66fb12144cd21ed8e2863b154a973d55d2e189e8c060a4426f717c1cbd6be5
+Size: 135244
+MD5sum: 584284a71095340355ac3b4c462b2400
+SHA256: 1edd7285c1835a6d684156ce3abd24281d7e38d7177bd825ce95f822f991c75d
 
 Package: vdx
 Version: 0.1.1

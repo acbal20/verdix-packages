@@ -7,14 +7,14 @@ Architectures: all aarch64 arm i686 x86_64
 Components: main
 Description: Repositorio oficial de VERDIX (JARVIX y VDX)
 MD5Sum:
- 0deba3488a90a490c935bb79b36d634e             2241 main/binary-aarch64/Packages
- 0deba3488a90a490c935bb79b36d634e             2241 main/binary-all/Packages
- 0deba3488a90a490c935bb79b36d634e             2241 main/binary-arm/Packages
- 0deba3488a90a490c935bb79b36d634e             2241 main/binary-i686/Packages
- 0deba3488a90a490c935bb79b36d634e             2241 main/binary-x86_64/Packages
+ 28378948e7eca8e2c4df4178d74ae889             3686 main/binary-aarch64/Packages
+ 28378948e7eca8e2c4df4178d74ae889             3686 main/binary-all/Packages
+ 28378948e7eca8e2c4df4178d74ae889             3686 main/binary-arm/Packages
+ 28378948e7eca8e2c4df4178d74ae889             3686 main/binary-i686/Packages
+ 28378948e7eca8e2c4df4178d74ae889             3686 main/binary-x86_64/Packages
 SHA256:
- f7d2eb9a3a7b2c37e064099d8b817a3162aa3c42b49a76bba9a450247dad6a4b             2241 main/binary-aarch64/Packages
- f7d2eb9a3a7b2c37e064099d8b817a3162aa3c42b49a76bba9a450247dad6a4b             2241 main/binary-all/Packages
- f7d2eb9a3a7b2c37e064099d8b817a3162aa3c42b49a76bba9a450247dad6a4b             2241 main/binary-arm/Packages
- f7d2eb9a3a7b2c37e064099d8b817a3162aa3c42b49a76bba9a450247dad6a4b             2241 main/binary-i686/Packages
- f7d2eb9a3a7b2c37e064099d8b817a3162aa3c42b49a76bba9a450247dad6a4b             2241 main/binary-x86_64/Packages
+ 17f1b091e3c10915b87dffc50225075c603886c069414c3ae1d526e30b78e157             3686 main/binary-aarch64/Packages
+ 17f1b091e3c10915b87dffc50225075c603886c069414c3ae1d526e30b78e157             3686 main/binary-all/Packages
+ 17f1b091e3c10915b87dffc50225075c603886c069414c3ae1d526e30b78e157             3686 main/binary-arm/Packages
+ 17f1b091e3c10915b87dffc50225075c603886c069414c3ae1d526e30b78e157             3686 main/binary-i686/Packages
+ 17f1b091e3c10915b87dffc50225075c603886c069414c3ae1d526e30b78e157             3686 main/binary-x86_64/Packages
